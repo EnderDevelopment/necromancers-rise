@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:notice",
+  "title": "Cool GUI",
+  "external_title": "Cool GUI",
+  "body": [
+    {
+      "type": "minecraft:plain_text",
+      "contents": "Welcome to the Cool GUI! Pick an option:"
+    }
+  ],
+  "actions": [
+    {
+      "label": "Heal Me",
+      "tooltip": "Full health, food and effects",
+      "action": {
+        "type": "run_command",
+        "command": "function coolgui:heal"
+      }
+    },
+    {
+      "label": "Give Gear",
+      "tooltip": "Diamond armor, tools and food",
+      "action": {
+        "type": "run_command",
+        "command": "function coolgui:gear"
+      }
+    },
+    {
+      "label": "Set Day",
+      "tooltip": "Set time to day and clear weather",
+      "action": {
+        "type": "run_command",
+        "command": "function coolgui:day"
+      }
+    },
+    {
+      "label": "Weather Toggle",
+      "tooltip": "Switch between clear and thunder",
+      "action": {
+        "type": "run_command",
+        "command": "function coolgui:weather"
+      }
+    },
+    {
+      "label": "Close",
+      "action": {
+        "type": "run_command",
+        "command": "function coolgui:nothing"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "Exit",
+    "action": {
+      "type": "run_command",
+      "command": "function coolgui:nothing"
+    }
+  }
+}
